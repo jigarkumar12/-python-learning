@@ -1,0 +1,11 @@
+numbers=(1,2,3,4,5,6,9)
+print(numbers[0])
+print(numbers[4])
+print(numbers[6])
+print(numbers[2])
+print(numbers[3])
+
+items=("apple","banana","orange")
+print(items[-1])
+print(len(items))
+print(items .count("apple"))
